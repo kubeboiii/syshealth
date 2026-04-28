@@ -1,0 +1,18 @@
+# Build output
+syshealth
+
+# Go toolchain
+*.exe
+*.test
+*.out
+/vendor/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.idea/
+.vscode/
+*.swp
+*.swo
